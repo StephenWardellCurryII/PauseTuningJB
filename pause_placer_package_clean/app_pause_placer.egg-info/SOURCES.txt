@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+app_pause_placer/__init__.py
+app_pause_placer/adaptive_pauses.py
+app_pause_placer/cli.py
+app_pause_placer/eval_harness.py
+app_pause_placer.egg-info/PKG-INFO
+app_pause_placer.egg-info/SOURCES.txt
+app_pause_placer.egg-info/dependency_links.txt
+app_pause_placer.egg-info/requires.txt
+app_pause_placer.egg-info/top_level.txt
+tests/test_app.py

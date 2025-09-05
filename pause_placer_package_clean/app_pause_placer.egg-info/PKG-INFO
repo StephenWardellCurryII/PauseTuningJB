@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: app_pause_placer
+Version: 0.1.0
+Summary: Adaptive Pause Placement (APP)
+Author: Your Name
+Requires-Python: >=3.8
+License-File: LICENSE
+Requires-Dist: sentence-transformers
+Dynamic: license-file
